@@ -1,0 +1,35 @@
+**Triage Agent Analysis:**
+- **Query classified as:** food
+- **Destination detected:** varanasi
+- **Duration:** not specified
+- **Budget:** not specified
+- **Group type:** not specified
+- **Interests:** food
+- **Agents to activate:** Places 
+
+---
+
+**Agents Activated:**
+- Triage Agent (classification + keywords)
+- Places Agent (RAG: search_knowledge_base tool)
+
+---
+
+**Where to Eat in Varanasi**
+- What: Famous vegetarian street food items including Kachori Sabzi at Ram Bhandar, Tamatar Chaat at Deena Chaat, Thandai (bhang version available at Holi), Malaiyo (winter-only frothy milk sweet), Banarasi Paan, Lassi at Blue Lassi Shop, and South Indian at Deena Cafe. Street food lanes are Vishwanath Gali and Godowlia Chowk.
+- Cost: Kachori Sabzi (Rs 30), Tamatar Chaat (Rs 40), Thandai (Rs 30-50), Malaiyo (Rs 30), Banarasi Paan (Rs 20-50), Lassi (Rs 50-80)
+- Timings: Not available in knowledge base
+- Best time: Year round
+- Tip: Not available in knowledge base
+
+**Cafe Picks in Varanasi** (limited food-related info)
+- What: Cafes with local experiences, but specific food choices not detailed in this entry.
+- Cost: Not available in knowledge base
+- Timings: Not available in knowledge base
+- Best time: November to February
+- Tip: Not available in knowledge base
+
+---
+⚠️ **Travel Alerts for varanasi:**
+- **weather_warning** (medium): Ganga Water Level Rising
+  Ganga river water level rising in Varanasi due to upstream rains. Lower ghats submerged. Boat rides suspended until water recedes. Ganga Aarti shifted to upper steps of Dashashwamedh Ghat.
